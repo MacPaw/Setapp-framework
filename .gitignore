@@ -102,7 +102,6 @@ fastlane/test_output
 
 # node.js, yarn, electron
 *.tgz
-yarn.lock
 yarn-error.log
 node_modules/
 /nodejs/lib/binding

@@ -19,7 +19,6 @@ This framework enables your app to be integrated with Setapp.
 
 ## Compatibility
 ![Swift Versions](https://img.shields.io/badge/Swift-5.0-blue)
-[![CocoaPods](http://img.shields.io/cocoapods/v/Setapp.svg)](http://cocoapods.org/?q=Setapp)
 
 ![Platforms](https://img.shields.io/badge/Platforms-iOS_%7C_macOS-blue)
 

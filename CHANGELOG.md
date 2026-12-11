@@ -1,3 +1,26 @@
+## [5.6.0] - 2026-12-11
+
+### New
+* [SetappAI] Added a decisions API — `setappAI.decisions.create(parameters:timeoutInterval:)`. Ask a decision model (such as `typesafe/jev-1.13` or `liquid/d1.1`) yes-or-no, choice, and score questions about a given state, and get back the answers along with their probabilities. The SetappAI sample app shows this in a new Decisions section.
+* [SetappAI] Added a web search API — `setappAI.webSearch.search(parameters:timeoutInterval:)`. Search the web with a search model (such as `exa/exa` or `brave/brave`) and get the provider's response. Provider options and the response are open JSON, so new providers and models work without a Setapp Framework update. The SetappAI sample app shows this in a new Web Search section.
+
+### Updated
+* [Distribution] CocoaPods support has been dropped — `Setapp.podspec` is removed, and new versions are no longer published to CocoaPods trunk. Use Swift Package Manager, Carthage, or manual integration instead.
+* [macOS, Mac Catalyst] Apps signed with the `com.apple.security.cs.disable-library-validation` entitlement now pass the integrity check and can bundle third-party dylibs.
+* [macOS, Mac Catalyst] The integrity check at launch now fails release builds that lack the hardened runtime or a team identifier.
+* [macOS, Mac Catalyst] Debug builds must be signed with a development team — ad-hoc ("Sign to Run Locally") builds now quit at launch.
+* [macOS, Mac Catalyst] An app that bundles the Setapp Framework but never starts it now quits with the integrity alert at launch.
+* [macOS, Mac Catalyst] `requestPendingUpdate` and `applyPendingUpdate` now fail with a new `SetappUpdateError`, whose `code` tells a missing write permission apart from other failures. The original Setapp error is still available under `NSUnderlyingErrorKey`.
+* [Electron] The sample app now uses Electron 45, electron-builder 26, and Electron Forge 8, and requires macOS 13 and Node.js 22.22.2+, 24.15+, or 26+. The Node.js wrapper no longer installs `rimraf` for consumers.
+
+### Fixed
+* [iOS] Logs and returned network errors no longer contain the activation token, and log files written by earlier versions are removed once at launch.
+* [iOS] `SetappSubscription.isActive` now correctly turns `false` once a subscription has expired — including offline and in app extensions. `start(with:)` publishes the subscription right away, and the Setapp Framework renews the license a few days before it expires, so extensions sharing a keychain access group with the app pick up the renewed license too.
+* [iOS] Resetting Setapp from the diagnostics menu or with `SetappManager.reset()` now deletes only the Setapp Framework's own keychain items, keeping your app's data intact.
+* [SetappAI] Responses no longer fail to decode when a reasoning item comes without `summary`. Image and file inputs now keep `image_url`, `file_id`, and `file_url`, and responses keep `previous_response_id` after decoding.
+* [macOS, Mac Catalyst] Integrity checks are now faster and more reliable — the Setapp Framework no longer hashes every loaded library at launch, trusts Apple libraries via Apple's root certificate, and reports a library with a broken or ad-hoc signature immediately.
+* [macOS, Mac Catalyst] The Setapp Framework now verifies the Setapp Agent's code signature before communicating with it, and reports a rejected Agent immediately instead of after a timeout.
+
 ## [5.5.6] - 2026-11-10
 
 ### Fixed

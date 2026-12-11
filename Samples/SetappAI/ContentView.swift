@@ -30,6 +30,10 @@ struct ContentView: View {
                         conversationSection
                         Divider()
                         chatSection
+                        Divider()
+                        decisionsSection
+                        Divider()
+                        webSearchSection
                     }
                     .padding()
                 }
@@ -322,6 +326,102 @@ struct ContentView: View {
                 .frame(minHeight: 200, maxHeight: 400)
                 .background(Color.secondary.opacity(0.1))
                 .cornerRadius(8)
+            }
+        }
+    }
+
+    // MARK: - Decisions Section
+
+    private var decisionsSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("Decisions")
+                .font(.headline)
+                .bold()
+
+            Text("Asks a decision model whether a tool call can run without asking the user.")
+                .font(.caption)
+                .foregroundColor(.secondary)
+
+            TextField("Shell command", text: $viewModel.decisionCommand)
+                .textFieldStyle(.roundedBorder)
+
+            Button {
+                viewModel.decideCommand()
+            } label: {
+                HStack {
+                    Image(systemName: "checkmark.shield")
+                    Text("Check Command")
+                }
+                .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(.bordered)
+            .disabled(viewModel.isDeciding || viewModel.decisionCommand.isEmpty)
+
+            if let error = viewModel.decisionsError {
+                errorView(type: "Decisions Error", error: error)
+            }
+
+            if viewModel.isDeciding {
+                ProgressView("Asking the model...")
+                    .frame(maxWidth: .infinity)
+            } else if let summary = viewModel.decisionSummary {
+                Text(summary)
+                    .font(.system(.caption, design: .monospaced))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding()
+                    .background(Color.secondary.opacity(0.1))
+                    .cornerRadius(8)
+            }
+        }
+    }
+
+    // MARK: - Web Search Section
+
+    private var webSearchSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("Web Search")
+                .font(.headline)
+                .bold()
+
+            Text("Searches the web with a search provider and lists the results it returns.")
+                .font(.caption)
+                .foregroundColor(.secondary)
+
+            Picker("Model", selection: $viewModel.webSearchModelID) {
+                ForEach(viewModel.webSearchModelIDs, id: \.self) { id in
+                    Text(id).tag(id)
+                }
+            }
+
+            TextField("Search query", text: $viewModel.webSearchQuery)
+                .textFieldStyle(.roundedBorder)
+
+            Button {
+                viewModel.searchWeb()
+            } label: {
+                HStack {
+                    Image(systemName: "magnifyingglass")
+                    Text("Search the Web")
+                }
+                .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(.bordered)
+            .disabled(viewModel.isSearching || viewModel.webSearchQuery.isEmpty)
+
+            if let error = viewModel.webSearchError {
+                errorView(type: "Web Search Error", error: error)
+            }
+
+            if viewModel.isSearching {
+                ProgressView("Searching...")
+                    .frame(maxWidth: .infinity)
+            } else if let summary = viewModel.webSearchSummary {
+                Text(summary)
+                    .font(.system(.caption, design: .monospaced))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding()
+                    .background(Color.secondary.opacity(0.1))
+                    .cornerRadius(8)
             }
         }
     }

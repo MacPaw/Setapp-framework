@@ -162,11 +162,13 @@ extension SetappAI.SetappAIAPI.Model.Mode {
   public static let audioTranscription: SetappAI.SetappAIAPI.Model.Mode
   public static let chat: SetappAI.SetappAIAPI.Model.Mode
   public static let completion: SetappAI.SetappAIAPI.Model.Mode
+  public static let decisions: SetappAI.SetappAIAPI.Model.Mode
   public static let embedding: SetappAI.SetappAIAPI.Model.Mode
   public static let imageGeneration: SetappAI.SetappAIAPI.Model.Mode
   public static let moderation: SetappAI.SetappAIAPI.Model.Mode
   public static let rerank: SetappAI.SetappAIAPI.Model.Mode
   public static let search: SetappAI.SetappAIAPI.Model.Mode
+  public static let webSearch: SetappAI.SetappAIAPI.Model.Mode
   public static let videoGeneration: SetappAI.SetappAIAPI.Model.Mode
 }
 extension SetappAI.SetappAIAPI.Model {
@@ -1016,6 +1018,210 @@ extension SetappAI.SetappAIAPI.Credits : SetappAI.SetappAICreditsAPIProtocol {
   #endif
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
   nonisolated(nonsending) public func balances(forceUpdate: Swift.Bool) async throws -> SetappAI.SetappAIAPI.Credits.Balances
+  #endif
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public typealias NoulAnswer = SetappAI.SetappAIAPI.Decisions.Answer.Noul
+  public typealias ChoiceAnswer = SetappAI.SetappAIAPI.Decisions.Answer.Choice
+  public typealias ScoreAnswer = SetappAI.SetappAIAPI.Decisions.Answer.Score
+}
+extension SetappAI.SetappAIAPI.Decisions.Asset {
+  public enum Format : Swift.Sendable {
+    public typealias RawValue = Swift.String
+    case png
+    case jpg
+    case jpeg
+    case unsupported(SetappAI.SetappAIAPI.Decisions.Asset.Format.RawValue)
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Asset.Format : SetappAI.SetappAIRawStringRepresentableEnum {
+  public static let allCases: [SetappAI.SetappAIAPI.Decisions.Asset.Format]
+  public var rawValue: SetappAI.SetappAIAPI.Decisions.Asset.Format.RawValue {
+    get
+  }
+  public typealias AllCases = [SetappAI.SetappAIAPI.Decisions.Asset.Format]
+  public typealias ExtendedGraphemeClusterLiteralType = SetappAI.SetappAIAPI.Decisions.Asset.Format.RawValue
+  public typealias StringLiteralType = SetappAI.SetappAIAPI.Decisions.Asset.Format.RawValue
+  public typealias UnicodeScalarLiteralType = SetappAI.SetappAIAPI.Decisions.Asset.Format.RawValue
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public struct Asset : Swift.Sendable, Swift.Equatable {
+    public var format: SetappAI.SetappAIAPI.Decisions.Asset.Format
+    public var data: Foundation.Data
+    public init(format: SetappAI.SetappAIAPI.Decisions.Asset.Format, data: Foundation.Data)
+    public static func == (a: SetappAI.SetappAIAPI.Decisions.Asset, b: SetappAI.SetappAIAPI.Decisions.Asset) -> Swift.Bool
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Asset : Swift.Encodable {
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions.Question {
+  public enum QuestionType : Swift.Sendable {
+    public typealias RawValue = Swift.String
+    case noul
+    case choice
+    case score
+    case unsupported(SetappAI.SetappAIAPI.Decisions.Question.QuestionType.RawValue)
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Question.QuestionType : SetappAI.SetappAIRawStringRepresentableEnum {
+  public static let allCases: [SetappAI.SetappAIAPI.Decisions.Question.QuestionType]
+  public var rawValue: SetappAI.SetappAIAPI.Decisions.Question.QuestionType.RawValue {
+    get
+  }
+  public typealias AllCases = [SetappAI.SetappAIAPI.Decisions.Question.QuestionType]
+  public typealias ExtendedGraphemeClusterLiteralType = SetappAI.SetappAIAPI.Decisions.Question.QuestionType.RawValue
+  public typealias StringLiteralType = SetappAI.SetappAIAPI.Decisions.Question.QuestionType.RawValue
+  public typealias UnicodeScalarLiteralType = SetappAI.SetappAIAPI.Decisions.Question.QuestionType.RawValue
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public enum State : Swift.Sendable {
+    case text(Swift.String)
+    case object([Swift.String : any Swift.Sendable])
+    case array([any Swift.Sendable])
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.State : Swift.Encodable {
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public struct Parameters : Swift.Sendable {
+    public var model: SetappAI.SetappAIAPI.Model
+    public var state: SetappAI.SetappAIAPI.Decisions.State
+    public var questions: [Swift.String : SetappAI.SetappAIAPI.Decisions.Question]
+    public var assets: [Swift.String : SetappAI.SetappAIAPI.Decisions.Asset]?
+    public var sessionID: Swift.String?
+    public var user: Swift.String?
+    public var additionalParameters: [Swift.String : any Swift.Sendable]?
+    public init(model: SetappAI.SetappAIAPI.Model, state: SetappAI.SetappAIAPI.Decisions.State, questions: [Swift.String : SetappAI.SetappAIAPI.Decisions.Question], assets: [Swift.String : SetappAI.SetappAIAPI.Decisions.Asset]? = .none, sessionID: Swift.String? = .none, user: Swift.String? = .none, additionalParameters: [Swift.String : any Swift.Sendable]? = .none)
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Parameters : Swift.Encodable {
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public struct Question : Swift.Sendable {
+    public var type: SetappAI.SetappAIAPI.Decisions.Question.QuestionType
+    public var instructions: (any Swift.Sendable)?
+    public var criteria: (any Swift.Sendable)?
+    public init(type: SetappAI.SetappAIAPI.Decisions.Question.QuestionType, instructions: (any Swift.Sendable)? = .none, criteria: (any Swift.Sendable)? = .none)
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Question {
+  public static func noul(instructions: Swift.String? = .none, ifTrue: Swift.String, ifFalse: Swift.String) -> SetappAI.SetappAIAPI.Decisions.Question
+  public static func choice(instructions: Swift.String? = .none, options: [Swift.String : Swift.String]) -> SetappAI.SetappAIAPI.Decisions.Question
+  public static func score(instructions: Swift.String? = .none, scale: [Swift.String]) -> SetappAI.SetappAIAPI.Decisions.Question
+}
+extension SetappAI.SetappAIAPI.Decisions.Question : Swift.Encodable {
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer {
+  public enum AnswerType : Swift.Sendable {
+    public typealias RawValue = Swift.String
+    case noul
+    case choice
+    case score
+    case refusal
+    case unsupported(SetappAI.SetappAIAPI.Decisions.Answer.AnswerType.RawValue)
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer.AnswerType : SetappAI.SetappAIRawStringRepresentableEnum {
+  public static let allCases: [SetappAI.SetappAIAPI.Decisions.Answer.AnswerType]
+  public var rawValue: SetappAI.SetappAIAPI.Decisions.Answer.AnswerType.RawValue {
+    get
+  }
+  public typealias AllCases = [SetappAI.SetappAIAPI.Decisions.Answer.AnswerType]
+  public typealias ExtendedGraphemeClusterLiteralType = SetappAI.SetappAIAPI.Decisions.Answer.AnswerType.RawValue
+  public typealias StringLiteralType = SetappAI.SetappAIAPI.Decisions.Answer.AnswerType.RawValue
+  public typealias UnicodeScalarLiteralType = SetappAI.SetappAIAPI.Decisions.Answer.AnswerType.RawValue
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer {
+  public struct Choice : Swift.Sendable, Swift.Equatable {
+    public let choice: Swift.String
+    public let probabilities: [Swift.String : Swift.Double]?
+    public let confidence: Swift.Double?
+    public init(choice: Swift.String, probabilities: [Swift.String : Swift.Double]?, confidence: Swift.Double?)
+    public static func == (a: SetappAI.SetappAIAPI.Decisions.Answer.Choice, b: SetappAI.SetappAIAPI.Decisions.Answer.Choice) -> Swift.Bool
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer.Choice : Swift.Decodable {
+  public init(from decoder: any Swift.Decoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer {
+  public struct Noul : Swift.Sendable, Swift.Equatable {
+    public let probability: Swift.Double
+    public let confidence: Swift.Double?
+    public init(probability: Swift.Double, confidence: Swift.Double?)
+    public static func == (a: SetappAI.SetappAIAPI.Decisions.Answer.Noul, b: SetappAI.SetappAIAPI.Decisions.Answer.Noul) -> Swift.Bool
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer.Noul : Swift.Decodable {
+  public init(from decoder: any Swift.Decoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer {
+  public struct Score : Swift.Sendable, Swift.Equatable {
+    public let score: Swift.Double
+    public let probabilities: [Swift.String : Swift.Double]?
+    public let legend: [Swift.String : Swift.String]?
+    public let confidence: Swift.Double?
+    public init(score: Swift.Double, probabilities: [Swift.String : Swift.Double]?, legend: [Swift.String : Swift.String]?, confidence: Swift.Double?)
+    public static func == (a: SetappAI.SetappAIAPI.Decisions.Answer.Score, b: SetappAI.SetappAIAPI.Decisions.Answer.Score) -> Swift.Bool
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer.Score : Swift.Decodable {
+  public init(from decoder: any Swift.Decoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public enum Answer : Swift.Sendable, Swift.Equatable {
+    case noul(SetappAI.SetappAIAPI.Decisions.Answer.Noul)
+    case choice(SetappAI.SetappAIAPI.Decisions.Answer.Choice)
+    case score(SetappAI.SetappAIAPI.Decisions.Answer.Score)
+    case refusal
+    case unsupported(SetappAI.SetappAIAPI.UnsupportedObject<SetappAI.SetappAIAPI.Decisions.Answer.AnswerType>)
+    public static func == (a: SetappAI.SetappAIAPI.Decisions.Answer, b: SetappAI.SetappAIAPI.Decisions.Answer) -> Swift.Bool
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Answer : Swift.Decodable {
+  public init(from decoder: any Swift.Decoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public struct DecisionsResponse : Swift.Sendable {
+    public let id: Swift.String
+    public let model: Swift.String
+    public let provider: Swift.String?
+    public let answers: [Swift.String : SetappAI.SetappAIAPI.Decisions.Answer]
+    public let annotations: [[Swift.String : any Swift.Sendable]]?
+    public let usage: SetappAI.SetappAIAPI.Decisions.Usage
+    public init(id: Swift.String, model: Swift.String, provider: Swift.String?, answers: [Swift.String : SetappAI.SetappAIAPI.Decisions.Answer], annotations: [[Swift.String : any Swift.Sendable]]?, usage: SetappAI.SetappAIAPI.Decisions.Usage)
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.DecisionsResponse : Swift.Decodable {
+  public init(from decoder: any Swift.Decoder) throws
+}
+extension SetappAI.SetappAIAPI.Decisions {
+  public struct Usage : Swift.Sendable, Swift.Equatable {
+    public let inputTokens: Swift.Int
+    public let outputTokens: Swift.Int
+    public let cachedTokens: Swift.Int?
+    public init(inputTokens: Swift.Int, outputTokens: Swift.Int, cachedTokens: Swift.Int?)
+    public static func == (a: SetappAI.SetappAIAPI.Decisions.Usage, b: SetappAI.SetappAIAPI.Decisions.Usage) -> Swift.Bool
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions.Usage : Swift.Decodable {
+  public init(from decoder: any Swift.Decoder) throws
+}
+extension SetappAI.SetappAIAPI {
+  public struct Decisions {
+  }
+}
+extension SetappAI.SetappAIAPI.Decisions : SetappAI.SetappAIDecisionsAPIProtocol {
+  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
+  nonisolated(nonsending) public func create(parameters: SetappAI.SetappAIAPI.Decisions.Parameters, timeoutInterval: Foundation.TimeInterval) async throws -> SetappAI.SetappAIAPI.Decisions.DecisionsResponse
+  #endif
+}
+public protocol SetappAIDecisionsAPIProtocol : Swift.Sendable {
+  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
+  nonisolated(nonsending) func create(parameters: SetappAI.SetappAIAPI.Decisions.Parameters, timeoutInterval: Foundation.TimeInterval) async throws -> SetappAI.SetappAIAPI.Decisions.DecisionsResponse
   #endif
 }
 extension SetappAI.SetappAIAPI.Images {
@@ -6106,6 +6312,54 @@ extension SetappAI.SetappAIAPI.Videos {
 extension SetappAI.SetappAIAPI.Videos.VideoResponse : Swift.Decodable {
   public init(from decoder: any Swift.Decoder) throws
 }
+extension SetappAI.SetappAIAPI.WebSearch {
+  public struct Location : Swift.Sendable, Swift.Equatable, Swift.Encodable {
+    public var latitude: Swift.Double
+    public var longitude: Swift.Double
+    public init(latitude: Swift.Double, longitude: Swift.Double)
+    public static func == (a: SetappAI.SetappAIAPI.WebSearch.Location, b: SetappAI.SetappAIAPI.WebSearch.Location) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+  }
+}
+extension SetappAI.SetappAIAPI.WebSearch {
+  public struct Parameters : Swift.Sendable {
+    public var model: SetappAI.SetappAIAPI.Model
+    public var query: Swift.String
+    public var limit: Swift.Int?
+    public var includeDomains: [Swift.String]?
+    public var excludeDomains: [Swift.String]?
+    public var country: Swift.String?
+    public var location: SetappAI.SetappAIAPI.WebSearch.Location?
+    public var providerOptions: [Swift.String : any Swift.Sendable]?
+    public var additionalParameters: [Swift.String : any Swift.Sendable]?
+    public init(model: SetappAI.SetappAIAPI.Model, query: Swift.String, limit: Swift.Int? = .none, includeDomains: [Swift.String]? = .none, excludeDomains: [Swift.String]? = .none, country: Swift.String? = .none, location: SetappAI.SetappAIAPI.WebSearch.Location? = .none, providerOptions: [Swift.String : any Swift.Sendable]? = .none, additionalParameters: [Swift.String : any Swift.Sendable]? = .none)
+  }
+}
+extension SetappAI.SetappAIAPI.WebSearch.Parameters : Swift.Encodable {
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+extension SetappAI.SetappAIAPI.WebSearch {
+  public struct WebSearchResponse : Swift.Sendable {
+    public let data: Foundation.Data
+    public let json: [Swift.String : any Swift.Sendable]
+    public init(data: Foundation.Data) throws
+    public func decode<T>(_ type: T.Type, using decoder: Foundation.JSONDecoder = JSONDecoder()) throws -> T where T : Swift.Decodable
+  }
+}
+extension SetappAI.SetappAIAPI {
+  public struct WebSearch {
+  }
+}
+extension SetappAI.SetappAIAPI.WebSearch : SetappAI.SetappAIWebSearchAPIProtocol {
+  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
+  nonisolated(nonsending) public func search(parameters: SetappAI.SetappAIAPI.WebSearch.Parameters, timeoutInterval: Foundation.TimeInterval) async throws -> SetappAI.SetappAIAPI.WebSearch.WebSearchResponse
+  #endif
+}
+public protocol SetappAIWebSearchAPIProtocol : Swift.Sendable {
+  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
+  nonisolated(nonsending) func search(parameters: SetappAI.SetappAIAPI.WebSearch.Parameters, timeoutInterval: Foundation.TimeInterval) async throws -> SetappAI.SetappAIAPI.WebSearch.WebSearchResponse
+  #endif
+}
 public enum SetappAIAPI {
 }
 public protocol SetappAIProtocol : Swift.Sendable {
@@ -6115,6 +6369,8 @@ public protocol SetappAIProtocol : Swift.Sendable {
   var images: any SetappAI.SetappAIImagesAPIProtocol { get }
   var audio: any SetappAI.SetappAIAudioAPIProtocol { get }
   var videos: any SetappAI.SetappAIVideosAPIProtocol { get }
+  var decisions: any SetappAI.SetappAIDecisionsAPIProtocol { get }
+  var webSearch: any SetappAI.SetappAIWebSearchAPIProtocol { get }
   var credits: any SetappAI.SetappAICreditsAPIProtocol { get }
   var links: any SetappAI.SetappAILinksAPIProtocol { get }
 }

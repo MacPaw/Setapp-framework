@@ -11,26 +11,29 @@
   "nodeGypRebuild": true,
   "buildDependenciesFromSource": true,
   "devDependencies": {
-    "@electron-forge/cli": "^7.6.0",
-    "@electron-forge/maker-dmg": "^7.6.0",
-    "@electron-forge/maker-zip": "^7.6.0",
-    "@electron-forge/plugin-auto-unpack-natives": "^7.6.0",
+    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^8.0.1",
     "@electron/notarize": "^2.1.0",
     "@electron/osx-sign": "^1.3.0",
     "@electron/universal": "^1.4.1",
     "app-root-dir": "^1.0.2",
-    "electron": "^28.0.0",
-    "electron-builder": "^24.6.3",
-    "node-gyp": "^10.2.0"
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.1",
+    "node-gyp": "^13.1.0"
+  },
+  "resolutions": {
+    "**/app-builder-lib/@electron/universal": "3.0.6",
+    "**/app-builder-lib/minimatch": "11.0.9"
   },
   "build": {
-    "buildVersion": "49",
+    "buildVersion": "50",
     "appId": "com.setapp.fmwk.macos.TestApp-setapp",
     "productName": "Setapp Electron App Demo",
     "copyright": "Copyright 2020-2023 Setapp Limited.",
     "icon": "app/res/SetappIcon.png",
     "mac": {
-      "minimumSystemVersion": "12.0",
+      "minimumSystemVersion": "13.0",
       "extraResources": [
         {
           "from": "app/res/setappPublicKey.pem",
@@ -72,7 +75,7 @@
     "afterSign": "scripts/notarize.js"
   },
   "scripts": {
-    "preinstall": "npm install --prefix ../.. && npm run build --prefix ../.. && mv $(npm pack ../..) setapp-framework-wrapper.tgz",
+    "preinstall": "npm install --prefix ../.. && npm run build --prefix ../.. && mv $(npm pack ../..) setapp-framework-wrapper.tgz && case \"$npm_config_user_agent\" in yarn/*) rm -f node_modules/.yarn-integrity && \"$npm_node_execpath\" \"$npm_execpath\" cache clean @setapp/framework-wrapper;; esac",
     "postinstall": "electron-builder install-app-deps",
     "build": "electron-builder --mac --universal",
     "forge:start": "electron-forge start",

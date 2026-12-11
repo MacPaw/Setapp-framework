@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		41D4B1D75F6E33F1A34D8D30 /* libPods-AppKit Sample (Swift, Pods).a in Frameworks */ = {isa = PBXBuildFile; fileRef = 605024E01C4AFF40736A381F /* libPods-AppKit Sample (Swift, Pods).a */; };
 		550EB04B290AB12E00FAD77D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 550EB04A290AB12E00FAD77D /* AppDelegate.m */; };
 		550EB051290AB12E00FAD77D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 550EB050290AB12E00FAD77D /* ViewController.m */; };
 		550EB05C290AB12F00FAD77D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 550EB05B290AB12F00FAD77D /* main.m */; };
@@ -15,14 +14,6 @@
 		550EB072290AB68E00FAD77D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
 		550EB073290AB68E00FAD77D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
 		550EB074290AB68F00FAD77D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
-		550EB07E290AC6D100FAD77D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C554D1A62812AA430070CB39 /* ViewController.m */; };
-		550EB07F290AC6D100FAD77D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C554D1AD2812AA440070CB39 /* main.m */; };
-		550EB080290AC6D100FAD77D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C554D1A32812AA430070CB39 /* AppDelegate.m */; };
-		550EB085290AC6D100FAD77D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
-		550EB08E290AC6E900FAD77D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 550EB050290AB12E00FAD77D /* ViewController.m */; };
-		550EB08F290AC6E900FAD77D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 550EB04A290AB12E00FAD77D /* AppDelegate.m */; };
-		550EB090290AC6E900FAD77D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 550EB05B290AB12F00FAD77D /* main.m */; };
-		550EB096290AC6E900FAD77D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
 		550EB0A1290AC76700FAD77D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C554D1A62812AA430070CB39 /* ViewController.m */; };
 		550EB0A2290AC76700FAD77D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C554D1AD2812AA440070CB39 /* main.m */; };
 		550EB0A3290AC76700FAD77D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C554D1A32812AA430070CB39 /* AppDelegate.m */; };
@@ -44,12 +35,6 @@
 		5540A11429806FDC00FBB865 /* setappPublicKey.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE7722911CEE400EA7525 /* setappPublicKey.pem */; };
 		5540A11529806FDC00FBB865 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE40290BCFE000849044 /* Main.storyboard */; };
 		5540A11629806FDC00FBB865 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
-		5540A11F29806FEF00FBB865 /* NSViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7632911C46F00EA7525 /* NSViewController+Setapp.swift */; };
-		5540A12029806FEF00FBB865 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550EB0E5290ACF8B00FAD77D /* AppDelegate.swift */; };
-		5540A12129806FEF00FBB865 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550EB0E7290ACF8B00FAD77D /* ViewController.swift */; };
-		5540A12529806FEF00FBB865 /* setappPublicKey.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE7722911CEE400EA7525 /* setappPublicKey.pem */; };
-		5540A12629806FEF00FBB865 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE40290BCFE000849044 /* Main.storyboard */; };
-		5540A12729806FEF00FBB865 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
 		5540A17C298070B100FBB865 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550EB0D1290ACEDF00FAD77D /* ViewController.swift */; };
 		5540A17D298070B100FBB865 /* UIViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE75D2911BEB900EA7525 /* UIViewController+Setapp.swift */; };
 		5540A17E298070B100FBB865 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550EB0CD290ACEDF00FAD77D /* AppDelegate.swift */; };
@@ -57,19 +42,10 @@
 		5540A183298070B100FBB865 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE76C2911CE6300EA7525 /* setappPublicKey-iOS.pem */; };
 		5540A184298070B100FBB865 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFADE8290BB0DE00849044 /* Main.storyboard */; };
 		5540A185298070B100FBB865 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
-		5540A18E298070BB00FBB865 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550EB0D1290ACEDF00FAD77D /* ViewController.swift */; };
-		5540A18F298070BB00FBB865 /* UIViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE75D2911BEB900EA7525 /* UIViewController+Setapp.swift */; };
-		5540A190298070BB00FBB865 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550EB0CD290ACEDF00FAD77D /* AppDelegate.swift */; };
-		5540A191298070BB00FBB865 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BFADE1290BA82100849044 /* SceneDelegate.swift */; };
-		5540A195298070BB00FBB865 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE76C2911CE6300EA7525 /* setappPublicKey-iOS.pem */; };
-		5540A196298070BB00FBB865 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFADE8290BB0DE00849044 /* Main.storyboard */; };
-		5540A197298070BB00FBB865 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
 		5540A1A2298072F700FBB865 /* SetappFramework-Resources.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 550EB0FC290AD28000FAD77D /* SetappFramework-Resources.bundle */; };
 		5541F53F29E9757200D360A8 /* WindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5541F53E29E9757200D360A8 /* WindowController.swift */; };
-		5541F54029E9757200D360A8 /* WindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5541F53E29E9757200D360A8 /* WindowController.swift */; };
 		5541F54129E9757200D360A8 /* WindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5541F53E29E9757200D360A8 /* WindowController.swift */; };
 		5541F54429E9763F00D360A8 /* WindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5541F54329E9763F00D360A8 /* WindowController.m */; };
-		5541F54529E9763F00D360A8 /* WindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5541F54329E9763F00D360A8 /* WindowController.m */; };
 		5541F54629E9763F00D360A8 /* WindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5541F54329E9763F00D360A8 /* WindowController.m */; };
 		5541F54C29EAFA2400D360A8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5541F54729E99D1F00D360A8 /* ContentView.swift */; };
 		555DFDE52980844B004D6874 /* Setapp.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 556E16D7290ADBF800C604C9 /* Setapp.xcframework */; };
@@ -78,28 +54,22 @@
 		557BE75F2911C0F700EA7525 /* UIViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE75D2911BEB900EA7525 /* UIViewController+Setapp.swift */; };
 		557BE7602911C27500EA7525 /* UIViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE75D2911BEB900EA7525 /* UIViewController+Setapp.swift */; };
 		557BE7612911C27600EA7525 /* UIViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE75D2911BEB900EA7525 /* UIViewController+Setapp.swift */; };
-		557BE7622911C27600EA7525 /* UIViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE75D2911BEB900EA7525 /* UIViewController+Setapp.swift */; };
 		557BE7642911C69F00EA7525 /* NSViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7632911C46F00EA7525 /* NSViewController+Setapp.swift */; };
 		557BE7652911C6A000EA7525 /* NSViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7632911C46F00EA7525 /* NSViewController+Setapp.swift */; };
 		557BE7662911C6A000EA7525 /* NSViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7632911C46F00EA7525 /* NSViewController+Setapp.swift */; };
-		557BE7672911C6A100EA7525 /* NSViewController+Setapp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7632911C46F00EA7525 /* NSViewController+Setapp.swift */; };
 		557BE76B2911CE1F00EA7525 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE76A2911CE1F00EA7525 /* setappPublicKey-iOS.pem */; platformFilter = ios; };
 		557BE76D2911CE6300EA7525 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE76C2911CE6300EA7525 /* setappPublicKey-iOS.pem */; };
 		557BE76F2911CEB500EA7525 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE76E2911CEB500EA7525 /* setappPublicKey-iOS.pem */; };
 		557BE7702911CEB500EA7525 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE76E2911CEB500EA7525 /* setappPublicKey-iOS.pem */; };
-		557BE7712911CEB500EA7525 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE76E2911CEB500EA7525 /* setappPublicKey-iOS.pem */; };
 		557BE7732911CEE400EA7525 /* setappPublicKey.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE7722911CEE400EA7525 /* setappPublicKey.pem */; };
 		557BE7752911CEF300EA7525 /* setappPublicKey.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE7742911CEF300EA7525 /* setappPublicKey.pem */; };
 		557BE7762911CEF300EA7525 /* setappPublicKey.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE7742911CEF300EA7525 /* setappPublicKey.pem */; };
-		557BE7772911CEF300EA7525 /* setappPublicKey.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE7742911CEF300EA7525 /* setappPublicKey.pem */; };
 		557BE77A2911CFD100EA7525 /* setappPublicKey.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE7792911CFD100EA7525 /* setappPublicKey.pem */; platformFilter = maccatalyst; };
 		557BE77C2911CFD900EA7525 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 557BE77B2911CFD900EA7525 /* setappPublicKey-iOS.pem */; platformFilter = ios; };
 		557BE7802911D08200EA7525 /* Empty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE77F2911D08200EA7525 /* Empty.swift */; };
 		557BE7812911D08200EA7525 /* Empty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE77F2911D08200EA7525 /* Empty.swift */; };
-		557BE7822911D08200EA7525 /* Empty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE77F2911D08200EA7525 /* Empty.swift */; };
 		557BE7842911D0A700EA7525 /* Empty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7832911D0A700EA7525 /* Empty.swift */; };
 		557BE7852911D0A700EA7525 /* Empty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7832911D0A700EA7525 /* Empty.swift */; };
-		557BE7862911D0A700EA7525 /* Empty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557BE7832911D0A700EA7525 /* Empty.swift */; };
 		55BFADC6290B1F3400849044 /* Setapp in Frameworks */ = {isa = PBXBuildFile; productRef = 55BFADC5290B1F3400849044 /* Setapp */; };
 		55BFADC8290B1F3D00849044 /* Setapp in Frameworks */ = {isa = PBXBuildFile; productRef = 55BFADC7290B1F3D00849044 /* Setapp */; };
 		55BFADCA290B1F4400849044 /* Setapp in Frameworks */ = {isa = PBXBuildFile; productRef = 55BFADC9290B1F4400849044 /* Setapp */; };
@@ -108,17 +78,14 @@
 		55BFADD0290B1F6100849044 /* Setapp in Frameworks */ = {isa = PBXBuildFile; productRef = 55BFADCF290B1F6100849044 /* Setapp */; };
 		55BFADDE290B2F9C00849044 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 55BFADDD290B2F9B00849044 /* SceneDelegate.m */; };
 		55BFADDF290B2F9C00849044 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 55BFADDD290B2F9B00849044 /* SceneDelegate.m */; };
-		55BFADE0290B2F9C00849044 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 55BFADDD290B2F9B00849044 /* SceneDelegate.m */; };
 		55BFADE2290BA82100849044 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BFADE1290BA82100849044 /* SceneDelegate.swift */; };
 		55BFADEE290BBB6F00849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFADE8290BB0DE00849044 /* Main.storyboard */; };
 		55BFAE43290BD0D300849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE40290BCFE000849044 /* Main.storyboard */; };
 		55BFAE47290BEA6200849044 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550EB0E5290ACF8B00FAD77D /* AppDelegate.swift */; };
 		55BFAE7D291073B500849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE792910434200849044 /* Main.storyboard */; };
 		55BFAE7E291073B600849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE792910434200849044 /* Main.storyboard */; };
-		55BFAE7F291073B600849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE792910434200849044 /* Main.storyboard */; };
 		55BFAE812911176C00849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE802911176700849044 /* Main.storyboard */; };
 		55BFAE822911176C00849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE802911176700849044 /* Main.storyboard */; };
-		55BFAE832911176C00849044 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55BFAE802911176700849044 /* Main.storyboard */; };
 		55BFAE882911329800849044 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BFAE852911328900849044 /* AppDelegate.swift */; };
 		55BFAE892911329800849044 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BFAE872911328900849044 /* ViewController.swift */; };
 		55BFAE8A2911329800849044 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BFAE862911328900849044 /* SceneDelegate.swift */; };
@@ -126,7 +93,6 @@
 		55CA3FD029E59FC100187665 /* SetappFramework-Resources.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 550EB0FC290AD28000FAD77D /* SetappFramework-Resources.bundle */; platformFilter = ios; };
 		55EA3A3F290AF755008C3A53 /* Setapp.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 556E16D7290ADBF800C604C9 /* Setapp.xcframework */; };
 		55F08E9929C36EF4007332AD /* Setapp.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 556E16D7290ADBF800C604C9 /* Setapp.xcframework */; };
-		5B070DFA5CCE7F4CF81C236B /* libPods-UIKit Sample (Swift, Pods).a in Frameworks */ = {isa = PBXBuildFile; fileRef = 1052E328F29BBB7F278AC38A /* libPods-UIKit Sample (Swift, Pods).a */; };
 		8412E2B62C6E26430010AAE5 /* SetappUsageReporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8412E2B52C6E26430010AAE5 /* SetappUsageReporter.swift */; };
 		845D448C2C6CA8DF00C9BAC8 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 845D448B2C6CA8DF00C9BAC8 /* WidgetKit.framework */; };
 		845D448E2C6CA8DF00C9BAC8 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 845D448D2C6CA8DF00C9BAC8 /* SwiftUI.framework */; };
@@ -158,9 +124,7 @@
 		C5E5031A2F43BC8E002C22AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C554D1A82812AA440070CB39 /* Assets.xcassets */; };
 		C5E503202F43BCD6002C22AE /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 691F681F7A6E6C3C3ACE4545 /* App.swift */; };
 		C5E503212F43BCD6002C22AE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3796B6A641A6E51E8CD65133 /* ContentView.swift */; };
-		DBD730D5CE2BCDB2621486B3 /* libPods-UIKit Sample (Obj-C, Pods).a in Frameworks */ = {isa = PBXBuildFile; fileRef = 094EFAF9FDA1E3646EF78E9C /* libPods-UIKit Sample (Obj-C, Pods).a */; };
 		E3E277FF4AC9444C57FDA400 /* setappPublicKey-iOS.pem in Resources */ = {isa = PBXBuildFile; fileRef = 35F96F57745D9800266D8C42 /* setappPublicKey-iOS.pem */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		EB1DB1476F617A31E5D5CBDE /* libPods-AppKit Sample (Obj-C, Pods).a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2DA030B4D29BD8E671F70E82 /* libPods-AppKit Sample (Obj-C, Pods).a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -234,19 +198,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0576D8DE9C4E028CF3DE557E /* Pods-AppKit Sample (Swift, Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppKit Sample (Swift, Pods).debug.xcconfig"; path = "Target Support Files/Pods-AppKit Sample (Swift, Pods)/Pods-AppKit Sample (Swift, Pods).debug.xcconfig"; sourceTree = "<group>"; };
-		0756937D9592F4E4414C34F3 /* Pods-UIKit Sample (Swift, Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UIKit Sample (Swift, Pods).debug.xcconfig"; path = "Target Support Files/Pods-UIKit Sample (Swift, Pods)/Pods-UIKit Sample (Swift, Pods).debug.xcconfig"; sourceTree = "<group>"; };
-		08708E1348A2E6D15DF31BD8 /* Pods-AppKit Sample (Swift, Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppKit Sample (Swift, Pods).release.xcconfig"; path = "Target Support Files/Pods-AppKit Sample (Swift, Pods)/Pods-AppKit Sample (Swift, Pods).release.xcconfig"; sourceTree = "<group>"; };
-		089EF6C54A1007FC37840632 /* Pods-UIKit Sample (Swift, Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UIKit Sample (Swift, Pods).release.xcconfig"; path = "Target Support Files/Pods-UIKit Sample (Swift, Pods)/Pods-UIKit Sample (Swift, Pods).release.xcconfig"; sourceTree = "<group>"; };
-		094EFAF9FDA1E3646EF78E9C /* libPods-UIKit Sample (Obj-C, Pods).a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-UIKit Sample (Obj-C, Pods).a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		0D457D510E1A53BB6BDDACA3 /* Pods-AppKit Sample (Obj-C, Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppKit Sample (Obj-C, Pods).debug.xcconfig"; path = "Target Support Files/Pods-AppKit Sample (Obj-C, Pods)/Pods-AppKit Sample (Obj-C, Pods).debug.xcconfig"; sourceTree = "<group>"; };
-		0F474144F284293BF1D245F8 /* Pods-iOS Sample (UIKit, ObjC, Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOS Sample (UIKit, ObjC, Pods).debug.xcconfig"; path = "Target Support Files/Pods-iOS Sample (UIKit, ObjC, Pods)/Pods-iOS Sample (UIKit, ObjC, Pods).debug.xcconfig"; sourceTree = "<group>"; };
-		1052E328F29BBB7F278AC38A /* libPods-UIKit Sample (Swift, Pods).a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-UIKit Sample (Swift, Pods).a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		2DA030B4D29BD8E671F70E82 /* libPods-AppKit Sample (Obj-C, Pods).a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-AppKit Sample (Obj-C, Pods).a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		35F96F57745D9800266D8C42 /* setappPublicKey-iOS.pem */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "setappPublicKey-iOS.pem"; sourceTree = "<group>"; };
 		3796B6A641A6E51E8CD65133 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = SetappAI/ContentView.swift; sourceTree = SOURCE_ROOT; };
 		3C49025B792C2B0979180A70 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = Info.plist; path = SetappAI/Info.plist; sourceTree = SOURCE_ROOT; };
-		423AA257ED8353B17B953FE6 /* Pods-Catalyst Sample (Swift, Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Catalyst Sample (Swift, Pods).debug.xcconfig"; path = "Target Support Files/Pods-Catalyst Sample (Swift, Pods)/Pods-Catalyst Sample (Swift, Pods).debug.xcconfig"; sourceTree = "<group>"; };
 		550EB047290AB12E00FAD77D /* SampleApp-UIKit-ObjC-SPM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-UIKit-ObjC-SPM.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		550EB049290AB12E00FAD77D /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		550EB04A290AB12E00FAD77D /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -256,8 +210,6 @@
 		550EB05B290AB12F00FAD77D /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		550EB064290AB14A00FAD77D /* SampleApp-SwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-SwiftUI.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		550EB066290AB14A00FAD77D /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
-		550EB08A290AC6D100FAD77D /* SampleApp-AppKit-ObjC-Pods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-AppKit-ObjC-Pods.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		550EB09B290AC6E900FAD77D /* SampleApp-UIKit-ObjC-Pods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-UIKit-ObjC-Pods.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		550EB0AD290AC76700FAD77D /* SampleApp-AppKit-ObjC-Manual.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-AppKit-ObjC-Manual.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		550EB0BE290AC77F00FAD77D /* SampleApp-UIKit-ObjC-Manual.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-UIKit-ObjC-Manual.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		550EB0CB290ACEDF00FAD77D /* SampleApp-UIKit-Swift-SPM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-UIKit-Swift-SPM.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -274,9 +226,7 @@
 		5533D5252C74BCB100231241 /* IntentsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = IntentsExtension.entitlements; sourceTree = "<group>"; };
 		5533D5272C74BF4300231241 /* SwiftUISample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SwiftUISample.entitlements; sourceTree = "<group>"; };
 		5540A11A29806FDC00FBB865 /* SampleApp-AppKit-Swift-Manual.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-AppKit-Swift-Manual.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		5540A12B29806FEF00FBB865 /* SampleApp-AppKit-Swift-Pods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-AppKit-Swift-Pods.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5540A189298070B100FBB865 /* SampleApp-UIKit-Swift-Manual.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-UIKit-Swift-Manual.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		5540A19B298070BB00FBB865 /* SampleApp-UIKit-Swift-Pods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-UIKit-Swift-Pods.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5541F53E29E9757200D360A8 /* WindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowController.swift; sourceTree = "<group>"; };
 		5541F54229E9763F00D360A8 /* WindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WindowController.h; sourceTree = "<group>"; };
 		5541F54329E9763F00D360A8 /* WindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WindowController.m; sourceTree = "<group>"; };
@@ -311,13 +261,10 @@
 		55BFAE872911328900849044 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		55BFAE8B291133B800849044 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
 		55EA3A6E290B15EA008C3A53 /* .production */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = .production; path = ..; sourceTree = "<group>"; };
-		605024E01C4AFF40736A381F /* libPods-AppKit Sample (Swift, Pods).a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-AppKit Sample (Swift, Pods).a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		63377B7A567FADFEFE431BE2 /* Pods-iOS Sample (UIKit, ObjC, Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOS Sample (UIKit, ObjC, Pods).release.xcconfig"; path = "Target Support Files/Pods-iOS Sample (UIKit, ObjC, Pods)/Pods-iOS Sample (UIKit, ObjC, Pods).release.xcconfig"; sourceTree = "<group>"; };
 		68554824282A732F00E53201 /* SampleApp-Catalyst.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-Catalyst.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		688C4F7D260C8E21007152F6 /* SampleApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SampleApp.entitlements; sourceTree = "<group>"; };
 		688C4F95260C8F55007152F6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		691F681F7A6E6C3C3ACE4545 /* App.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = App.swift; path = SetappAI/App.swift; sourceTree = SOURCE_ROOT; };
-		7D55BE94C17512E71C9D841B /* libPods-Catalyst Sample (Swift, Pods).a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Catalyst Sample (Swift, Pods).a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8412E2B52C6E26430010AAE5 /* SetappUsageReporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetappUsageReporter.swift; sourceTree = "<group>"; };
 		845D448A2C6CA8DF00C9BAC8 /* Extension Sample (Widget).appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Extension Sample (Widget).appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		845D448B2C6CA8DF00C9BAC8 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
@@ -338,12 +285,6 @@
 		84CD7DCC2C6CDD4100543A2E /* SampleIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleIntent.swift; sourceTree = "<group>"; };
 		84CD7DCE2C6CDD4100543A2E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		84CD7DDA2C6CE6F600543A2E /* setappPublicKey.pem */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = setappPublicKey.pem; path = Shared/setappPublicKey.pem; sourceTree = SOURCE_ROOT; };
-		98F19E99C32ED2FDC9E67A6D /* Pods-AppKit Sample (Obj-C, Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppKit Sample (Obj-C, Pods).release.xcconfig"; path = "Target Support Files/Pods-AppKit Sample (Obj-C, Pods)/Pods-AppKit Sample (Obj-C, Pods).release.xcconfig"; sourceTree = "<group>"; };
-		9A2F92B71E49F79C93C2B4FB /* Pods-macOS Sample (AppKit, ObjC, Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-macOS Sample (AppKit, ObjC, Pods).debug.xcconfig"; path = "Target Support Files/Pods-macOS Sample (AppKit, ObjC, Pods)/Pods-macOS Sample (AppKit, ObjC, Pods).debug.xcconfig"; sourceTree = "<group>"; };
-		A38164CCF381E19AAB487555 /* Pods-macOS Sample (AppKit, ObjC, Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-macOS Sample (AppKit, ObjC, Pods).release.xcconfig"; path = "Target Support Files/Pods-macOS Sample (AppKit, ObjC, Pods)/Pods-macOS Sample (AppKit, ObjC, Pods).release.xcconfig"; sourceTree = "<group>"; };
-		B30CC11829711F91204D5ED4 /* Pods-SwiftUI Sample (Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftUI Sample (Pods).release.xcconfig"; path = "Target Support Files/Pods-SwiftUI Sample (Pods)/Pods-SwiftUI Sample (Pods).release.xcconfig"; sourceTree = "<group>"; };
-		BC79128019E6F57CACD85295 /* Pods-UIKit Sample (Obj-C, Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UIKit Sample (Obj-C, Pods).release.xcconfig"; path = "Target Support Files/Pods-UIKit Sample (Obj-C, Pods)/Pods-UIKit Sample (Obj-C, Pods).release.xcconfig"; sourceTree = "<group>"; };
-		C164806A56C7CAD0BA237AF0 /* Pods-SwiftUI Sample (Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftUI Sample (Pods).debug.xcconfig"; path = "Target Support Files/Pods-SwiftUI Sample (Pods)/Pods-SwiftUI Sample (Pods).debug.xcconfig"; sourceTree = "<group>"; };
 		C541A0872F44899000EE30F7 /* AIViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIViewModel.swift; sourceTree = "<group>"; };
 		C554D1A02812AA430070CB39 /* SampleApp-AppKit-ObjC-SPM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SampleApp-AppKit-ObjC-SPM.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		C554D1A22812AA430070CB39 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
@@ -353,11 +294,8 @@
 		C554D1A82812AA440070CB39 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C554D1AD2812AA440070CB39 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		C5E5031E2F43BC8E002C22AE /* SetappAI Sample (SPM).app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SetappAI Sample (SPM).app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C5FC7CABE3C53CA4882C8D8B /* libPods-SwiftUI Sample (Pods).a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-SwiftUI Sample (Pods).a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		DF2A75069C57ADB97B3F0309 /* Pods-Catalyst Sample (Swift, Pods).release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Catalyst Sample (Swift, Pods).release.xcconfig"; path = "Target Support Files/Pods-Catalyst Sample (Swift, Pods)/Pods-Catalyst Sample (Swift, Pods).release.xcconfig"; sourceTree = "<group>"; };
 		E1838D15DB3126E4A7DFF210 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		E355A111B602A593BE3BDFB7 /* setappPublicKey.pem */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = setappPublicKey.pem; sourceTree = "<group>"; };
-		F9463ECC4B9B7C6769FAE761 /* Pods-UIKit Sample (Obj-C, Pods).debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UIKit Sample (Obj-C, Pods).debug.xcconfig"; path = "Target Support Files/Pods-UIKit Sample (Obj-C, Pods)/Pods-UIKit Sample (Obj-C, Pods).debug.xcconfig"; sourceTree = "<group>"; };
 		FC53A1439BCFDA0A69BE698A /* SetappAISample.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; name = SetappAISample.entitlements; path = SetappAI/SetappAISample.entitlements; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
@@ -375,22 +313,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				55BFADC6290B1F3400849044 /* Setapp in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		550EB081290AC6D100FAD77D /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				EB1DB1476F617A31E5D5CBDE /* libPods-AppKit Sample (Obj-C, Pods).a in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		550EB092290AC6E900FAD77D /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				DBD730D5CE2BCDB2621486B3 /* libPods-UIKit Sample (Obj-C, Pods).a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -434,27 +356,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5540A12229806FEF00FBB865 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				41D4B1D75F6E33F1A34D8D30 /* libPods-AppKit Sample (Swift, Pods).a in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		5540A180298070B100FBB865 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				555DFDE52980844B004D6874 /* Setapp.xcframework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		5540A192298070BB00FBB865 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				5B070DFA5CCE7F4CF81C236B /* libPods-UIKit Sample (Swift, Pods).a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -607,29 +513,6 @@
 			path = "App Extensions";
 			sourceTree = "<group>";
 		};
-		55770BC72238474E5DA6C588 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				0F474144F284293BF1D245F8 /* Pods-iOS Sample (UIKit, ObjC, Pods).debug.xcconfig */,
-				63377B7A567FADFEFE431BE2 /* Pods-iOS Sample (UIKit, ObjC, Pods).release.xcconfig */,
-				9A2F92B71E49F79C93C2B4FB /* Pods-macOS Sample (AppKit, ObjC, Pods).debug.xcconfig */,
-				A38164CCF381E19AAB487555 /* Pods-macOS Sample (AppKit, ObjC, Pods).release.xcconfig */,
-				0D457D510E1A53BB6BDDACA3 /* Pods-AppKit Sample (Obj-C, Pods).debug.xcconfig */,
-				98F19E99C32ED2FDC9E67A6D /* Pods-AppKit Sample (Obj-C, Pods).release.xcconfig */,
-				0576D8DE9C4E028CF3DE557E /* Pods-AppKit Sample (Swift, Pods).debug.xcconfig */,
-				08708E1348A2E6D15DF31BD8 /* Pods-AppKit Sample (Swift, Pods).release.xcconfig */,
-				423AA257ED8353B17B953FE6 /* Pods-Catalyst Sample (Swift, Pods).debug.xcconfig */,
-				DF2A75069C57ADB97B3F0309 /* Pods-Catalyst Sample (Swift, Pods).release.xcconfig */,
-				C164806A56C7CAD0BA237AF0 /* Pods-SwiftUI Sample (Pods).debug.xcconfig */,
-				B30CC11829711F91204D5ED4 /* Pods-SwiftUI Sample (Pods).release.xcconfig */,
-				F9463ECC4B9B7C6769FAE761 /* Pods-UIKit Sample (Obj-C, Pods).debug.xcconfig */,
-				BC79128019E6F57CACD85295 /* Pods-UIKit Sample (Obj-C, Pods).release.xcconfig */,
-				0756937D9592F4E4414C34F3 /* Pods-UIKit Sample (Swift, Pods).debug.xcconfig */,
-				089EF6C54A1007FC37840632 /* Pods-UIKit Sample (Swift, Pods).release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		55EA3A6D290B15EA008C3A53 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
@@ -650,7 +533,6 @@
 				688C4F5E260C8D7B007152F6 /* Products */,
 				55EA3A6D290B15EA008C3A53 /* Packages */,
 				688C4F79260C8E17007152F6 /* Frameworks */,
-				55770BC72238474E5DA6C588 /* Pods */,
 				90ECFD6CAAB5BBADA0501749 /* SetappAI */,
 			);
 			indentWidth = 4;
@@ -666,16 +548,12 @@
 				68554824282A732F00E53201 /* SampleApp-Catalyst.app */,
 				550EB047290AB12E00FAD77D /* SampleApp-UIKit-ObjC-SPM.app */,
 				550EB064290AB14A00FAD77D /* SampleApp-SwiftUI.app */,
-				550EB08A290AC6D100FAD77D /* SampleApp-AppKit-ObjC-Pods.app */,
-				550EB09B290AC6E900FAD77D /* SampleApp-UIKit-ObjC-Pods.app */,
 				550EB0AD290AC76700FAD77D /* SampleApp-AppKit-ObjC-Manual.app */,
 				550EB0BE290AC77F00FAD77D /* SampleApp-UIKit-ObjC-Manual.app */,
 				550EB0CB290ACEDF00FAD77D /* SampleApp-UIKit-Swift-SPM.app */,
 				550EB0E3290ACF8B00FAD77D /* SampleApp-AppKit-Swift-SPM.app */,
 				5540A11A29806FDC00FBB865 /* SampleApp-AppKit-Swift-Manual.app */,
-				5540A12B29806FEF00FBB865 /* SampleApp-AppKit-Swift-Pods.app */,
 				5540A189298070B100FBB865 /* SampleApp-UIKit-Swift-Manual.app */,
-				5540A19B298070BB00FBB865 /* SampleApp-UIKit-Swift-Pods.app */,
 				845D448A2C6CA8DF00C9BAC8 /* Extension Sample (Widget).appex */,
 				84CD7D7D2C6CC2AF00543A2E /* Extension Sample (Keyboard).appex */,
 				84CD7DC82C6CDD4100543A2E /* Extension Sample (App Intents).appex */,
@@ -703,12 +581,6 @@
 			isa = PBXGroup;
 			children = (
 				550EB0F6290AD1A700FAD77D /* Setapp.xcframework */,
-				2DA030B4D29BD8E671F70E82 /* libPods-AppKit Sample (Obj-C, Pods).a */,
-				605024E01C4AFF40736A381F /* libPods-AppKit Sample (Swift, Pods).a */,
-				7D55BE94C17512E71C9D841B /* libPods-Catalyst Sample (Swift, Pods).a */,
-				C5FC7CABE3C53CA4882C8D8B /* libPods-SwiftUI Sample (Pods).a */,
-				094EFAF9FDA1E3646EF78E9C /* libPods-UIKit Sample (Obj-C, Pods).a */,
-				1052E328F29BBB7F278AC38A /* libPods-UIKit Sample (Swift, Pods).a */,
 				845D448B2C6CA8DF00C9BAC8 /* WidgetKit.framework */,
 				845D448D2C6CA8DF00C9BAC8 /* SwiftUI.framework */,
 				7A258351DDC25B3BE4ED23E5 /* iOS */,
@@ -847,44 +719,6 @@
 			productReference = 550EB064290AB14A00FAD77D /* SampleApp-SwiftUI.app */;
 			productType = "com.apple.product-type.application";
 		};
-		550EB079290AC6D100FAD77D /* AppKit Sample (Obj-C, Pods) */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 550EB087290AC6D100FAD77D /* Build configuration list for PBXNativeTarget "AppKit Sample (Obj-C, Pods)" */;
-			buildPhases = (
-				550EB07A290AC6D100FAD77D /* [CP] Check Pods Manifest.lock */,
-				550EB07B290AC6D100FAD77D /* Sources */,
-				550EB081290AC6D100FAD77D /* Frameworks */,
-				550EB083290AC6D100FAD77D /* Resources */,
-				7390FC31C6A861601009050F /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "AppKit Sample (Obj-C, Pods)";
-			productName = "SetappSample-macOS-ObjectiveC";
-			productReference = 550EB08A290AC6D100FAD77D /* SampleApp-AppKit-ObjC-Pods.app */;
-			productType = "com.apple.product-type.application";
-		};
-		550EB08B290AC6E900FAD77D /* UIKit Sample (Obj-C, Pods) */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 550EB098290AC6E900FAD77D /* Build configuration list for PBXNativeTarget "UIKit Sample (Obj-C, Pods)" */;
-			buildPhases = (
-				4489A21443CB5BF8F9D8AEA9 /* [CP] Check Pods Manifest.lock */,
-				550EB08C290AC6E900FAD77D /* Sources */,
-				550EB092290AC6E900FAD77D /* Frameworks */,
-				550EB093290AC6E900FAD77D /* Resources */,
-				C686FE6B7BB10E55BC8200B5 /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "UIKit Sample (Obj-C, Pods)";
-			productName = "iOS Sample (UIKit, ObjC)";
-			productReference = 550EB09B290AC6E900FAD77D /* SampleApp-UIKit-ObjC-Pods.app */;
-			productType = "com.apple.product-type.application";
-		};
 		550EB09C290AC76700FAD77D /* AppKit Sample (Obj-C, Manual) */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 550EB0AA290AC76700FAD77D /* Build configuration list for PBXNativeTarget "AppKit Sample (Obj-C, Manual)" */;
@@ -977,25 +811,6 @@
 			productReference = 5540A11A29806FDC00FBB865 /* SampleApp-AppKit-Swift-Manual.app */;
 			productType = "com.apple.product-type.application";
 		};
-		5540A11C29806FEF00FBB865 /* AppKit Sample (Swift, Pods) */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 5540A12829806FEF00FBB865 /* Build configuration list for PBXNativeTarget "AppKit Sample (Swift, Pods)" */;
-			buildPhases = (
-				1F30F20B36CBAD44530BFEFD /* [CP] Check Pods Manifest.lock */,
-				5540A11E29806FEF00FBB865 /* Sources */,
-				5540A12229806FEF00FBB865 /* Frameworks */,
-				5540A12429806FEF00FBB865 /* Resources */,
-				A973B6237FE6C65A68ABC5BB /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "AppKit Sample (Swift, Pods)";
-			productName = "macOS Sample (AppKit, Swift)";
-			productReference = 5540A12B29806FEF00FBB865 /* SampleApp-AppKit-Swift-Pods.app */;
-			productType = "com.apple.product-type.application";
-		};
 		5540A179298070B100FBB865 /* UIKit Sample (Swift, Manual) */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5540A186298070B100FBB865 /* Build configuration list for PBXNativeTarget "UIKit Sample (Swift, Manual)" */;
@@ -1011,25 +826,6 @@
 			name = "UIKit Sample (Swift, Manual)";
 			productName = "iOS Sample (UIKit, Swift)";
 			productReference = 5540A189298070B100FBB865 /* SampleApp-UIKit-Swift-Manual.app */;
-			productType = "com.apple.product-type.application";
-		};
-		5540A18B298070BB00FBB865 /* UIKit Sample (Swift, Pods) */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 5540A198298070BB00FBB865 /* Build configuration list for PBXNativeTarget "UIKit Sample (Swift, Pods)" */;
-			buildPhases = (
-				B7BFFEE47AFE032E83C95CE3 /* [CP] Check Pods Manifest.lock */,
-				5540A18D298070BB00FBB865 /* Sources */,
-				5540A192298070BB00FBB865 /* Frameworks */,
-				5540A194298070BB00FBB865 /* Resources */,
-				A12FD5E7F52893A8FC2E7F84 /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "UIKit Sample (Swift, Pods)";
-			productName = "iOS Sample (UIKit, Swift)";
-			productReference = 5540A19B298070BB00FBB865 /* SampleApp-UIKit-Swift-Pods.app */;
 			productType = "com.apple.product-type.application";
 		};
 		68554823282A732F00E53201 /* Catalyst Sample */ = {
@@ -1207,10 +1003,8 @@
 			projectRoot = "";
 			targets = (
 				550EB09C290AC76700FAD77D /* AppKit Sample (Obj-C, Manual) */,
-				550EB079290AC6D100FAD77D /* AppKit Sample (Obj-C, Pods) */,
 				C554D19F2812AA430070CB39 /* AppKit Sample (Obj-C, SPM) */,
 				5540A10B29806FDC00FBB865 /* AppKit Sample (Swift, Manual) */,
-				5540A11C29806FEF00FBB865 /* AppKit Sample (Swift, Pods) */,
 				550EB0E2290ACF8B00FAD77D /* AppKit Sample (Swift, SPM) */,
 				68554823282A732F00E53201 /* Catalyst Sample */,
 				84CD7DC72C6CDD4100543A2E /* Extension Sample (App Intents) */,
@@ -1218,10 +1012,8 @@
 				845D44892C6CA8DF00C9BAC8 /* Extension Sample (Widget) */,
 				550EB063290AB14A00FAD77D /* SwiftUI Sample + Extensions */,
 				550EB0AE290AC77F00FAD77D /* UIKit Sample (Obj-C, Manual) */,
-				550EB08B290AC6E900FAD77D /* UIKit Sample (Obj-C, Pods) */,
 				550EB046290AB12E00FAD77D /* UIKit Sample (Obj-C, SPM) */,
 				5540A179298070B100FBB865 /* UIKit Sample (Swift, Manual) */,
-				5540A18B298070BB00FBB865 /* UIKit Sample (Swift, Pods) */,
 				550EB0CA290ACEDF00FAD77D /* UIKit Sample (Swift, SPM) */,
 				C5E5030E2F43BC8E002C22AE /* SetappAI Sample (SPM) */,
 			);
@@ -1247,26 +1039,6 @@
 				552F5CE5297ECBD600DFDCDD /* setappPublicKey.pem in Resources */,
 				557BE76B2911CE1F00EA7525 /* setappPublicKey-iOS.pem in Resources */,
 				550EB072290AB68E00FAD77D /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		550EB083290AC6D100FAD77D /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				557BE7772911CEF300EA7525 /* setappPublicKey.pem in Resources */,
-				55BFAE7F291073B600849044 /* Main.storyboard in Resources */,
-				550EB085290AC6D100FAD77D /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		550EB093290AC6E900FAD77D /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				55BFAE832911176C00849044 /* Main.storyboard in Resources */,
-				557BE7712911CEB500EA7525 /* setappPublicKey-iOS.pem in Resources */,
-				550EB096290AC6E900FAD77D /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1321,16 +1093,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5540A12429806FEF00FBB865 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				5540A12529806FEF00FBB865 /* setappPublicKey.pem in Resources */,
-				5540A12629806FEF00FBB865 /* Main.storyboard in Resources */,
-				5540A12729806FEF00FBB865 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		5540A182298070B100FBB865 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -1339,16 +1101,6 @@
 				5540A183298070B100FBB865 /* setappPublicKey-iOS.pem in Resources */,
 				5540A184298070B100FBB865 /* Main.storyboard in Resources */,
 				5540A185298070B100FBB865 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		5540A194298070BB00FBB865 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				5540A195298070BB00FBB865 /* setappPublicKey-iOS.pem in Resources */,
-				5540A196298070BB00FBB865 /* Main.storyboard in Resources */,
-				5540A197298070BB00FBB865 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1411,165 +1163,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		1F30F20B36CBAD44530BFEFD /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AppKit Sample (Swift, Pods)-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		4489A21443CB5BF8F9D8AEA9 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-UIKit Sample (Obj-C, Pods)-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		550EB07A290AC6D100FAD77D /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AppKit Sample (Obj-C, Pods)-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		7390FC31C6A861601009050F /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppKit Sample (Obj-C, Pods)/Pods-AppKit Sample (Obj-C, Pods)-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppKit Sample (Obj-C, Pods)/Pods-AppKit Sample (Obj-C, Pods)-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AppKit Sample (Obj-C, Pods)/Pods-AppKit Sample (Obj-C, Pods)-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		A12FD5E7F52893A8FC2E7F84 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-UIKit Sample (Swift, Pods)/Pods-UIKit Sample (Swift, Pods)-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-UIKit Sample (Swift, Pods)/Pods-UIKit Sample (Swift, Pods)-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-UIKit Sample (Swift, Pods)/Pods-UIKit Sample (Swift, Pods)-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		A973B6237FE6C65A68ABC5BB /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppKit Sample (Swift, Pods)/Pods-AppKit Sample (Swift, Pods)-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppKit Sample (Swift, Pods)/Pods-AppKit Sample (Swift, Pods)-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AppKit Sample (Swift, Pods)/Pods-AppKit Sample (Swift, Pods)-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		B7BFFEE47AFE032E83C95CE3 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-UIKit Sample (Swift, Pods)-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		C686FE6B7BB10E55BC8200B5 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-UIKit Sample (Obj-C, Pods)/Pods-UIKit Sample (Obj-C, Pods)-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-UIKit Sample (Obj-C, Pods)/Pods-UIKit Sample (Obj-C, Pods)-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-UIKit Sample (Obj-C, Pods)/Pods-UIKit Sample (Obj-C, Pods)-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		550EB043290AB12E00FAD77D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -1590,32 +1183,6 @@
 			files = (
 				550EB067290AB14A00FAD77D /* App.swift in Sources */,
 				5541F54C29EAFA2400D360A8 /* ContentView.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		550EB07B290AC6D100FAD77D /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				550EB07E290AC6D100FAD77D /* ViewController.m in Sources */,
-				5541F54529E9763F00D360A8 /* WindowController.m in Sources */,
-				557BE7672911C6A100EA7525 /* NSViewController+Setapp.swift in Sources */,
-				550EB07F290AC6D100FAD77D /* main.m in Sources */,
-				550EB080290AC6D100FAD77D /* AppDelegate.m in Sources */,
-				557BE7822911D08200EA7525 /* Empty.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		550EB08C290AC6E900FAD77D /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				55BFADE0290B2F9C00849044 /* SceneDelegate.m in Sources */,
-				550EB08E290AC6E900FAD77D /* ViewController.m in Sources */,
-				550EB08F290AC6E900FAD77D /* AppDelegate.m in Sources */,
-				550EB090290AC6E900FAD77D /* main.m in Sources */,
-				557BE7622911C27600EA7525 /* UIViewController+Setapp.swift in Sources */,
-				557BE7862911D0A700EA7525 /* Empty.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1678,17 +1245,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5540A11E29806FEF00FBB865 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				5540A11F29806FEF00FBB865 /* NSViewController+Setapp.swift in Sources */,
-				5541F54029E9757200D360A8 /* WindowController.swift in Sources */,
-				5540A12029806FEF00FBB865 /* AppDelegate.swift in Sources */,
-				5540A12129806FEF00FBB865 /* ViewController.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		5540A17B298070B100FBB865 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -1697,17 +1253,6 @@
 				5540A17D298070B100FBB865 /* UIViewController+Setapp.swift in Sources */,
 				5540A17E298070B100FBB865 /* AppDelegate.swift in Sources */,
 				5540A17F298070B100FBB865 /* SceneDelegate.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		5540A18D298070BB00FBB865 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				5540A18E298070BB00FBB865 /* ViewController.swift in Sources */,
-				5540A18F298070BB00FBB865 /* UIViewController+Setapp.swift in Sources */,
-				5540A190298070BB00FBB865 /* AppDelegate.swift in Sources */,
-				5540A191298070BB00FBB865 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2008,165 +1553,6 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
-		550EB088290AC6D100FAD77D /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0D457D510E1A53BB6BDDACA3 /* Pods-AppKit Sample (Obj-C, Pods).debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_ENTITLEMENTS = Shared/SampleApp.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Manual;
-				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=macosx*]" = MEHY5QF425;
-				ENABLE_HARDENED_RUNTIME = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = AppKit/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_NSMainStoryboardFile = Main;
-				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
-				INFOPLIST_OUTPUT_FORMAT = XML;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.setapp.fmwk.macos.TestApp-setapp";
-				PRODUCT_NAME = "SampleApp-AppKit-ObjC-Pods";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "match Development com.setapp.fmwk.macos.TestApp-setapp macos";
-				SDKROOT = macosx;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-			};
-			name = Debug;
-		};
-		550EB089290AC6D100FAD77D /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 98F19E99C32ED2FDC9E67A6D /* Pods-AppKit Sample (Obj-C, Pods).release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_ENTITLEMENTS = Shared/SampleApp.entitlements;
-				CODE_SIGN_IDENTITY = "Developer ID Application";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
-				CODE_SIGN_STYLE = Manual;
-				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=macosx*]" = MEHY5QF425;
-				ENABLE_HARDENED_RUNTIME = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = AppKit/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_NSMainStoryboardFile = Main;
-				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
-				INFOPLIST_OUTPUT_FORMAT = XML;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.setapp.fmwk.macos.TestApp-setapp";
-				PRODUCT_NAME = "SampleApp-AppKit-ObjC-Pods";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "match Direct com.setapp.fmwk.macos.TestApp-setapp macos";
-				SDKROOT = macosx;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
-		};
-		550EB099290AC6E900FAD77D /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = F9463ECC4B9B7C6769FAE761 /* Pods-UIKit Sample (Obj-C, Pods).debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CODE_SIGN_STYLE = Manual;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MEHY5QF425;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "UIKit/Objective-C/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETPLACES = com.macpaw.marketplace.ios.eu;
-				PRODUCT_BUNDLE_IDENTIFIER = com.setapp.fmwk.ios.TestApp;
-				PRODUCT_NAME = "SampleApp-UIKit-ObjC-Pods";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.setapp.fmwk.ios.TestApp";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		550EB09A290AC6E900FAD77D /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = BC79128019E6F57CACD85295 /* Pods-UIKit Sample (Obj-C, Pods).release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CODE_SIGN_IDENTITY = "Apple Distribution";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
-				CODE_SIGN_STYLE = Manual;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MEHY5QF425;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "UIKit/Objective-C/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETPLACES = com.macpaw.marketplace.ios.eu;
-				PRODUCT_BUNDLE_IDENTIFIER = com.setapp.fmwk.ios.TestApp;
-				PRODUCT_NAME = "SampleApp-UIKit-ObjC-Pods";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AppStore com.setapp.fmwk.ios.TestApp";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -2613,88 +1999,6 @@
 			};
 			name = Release;
 		};
-		5540A12929806FEF00FBB865 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0576D8DE9C4E028CF3DE557E /* Pods-AppKit Sample (Swift, Pods).debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CODE_SIGN_ENTITLEMENTS = Shared/SampleApp.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Manual;
-				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=macosx*]" = MEHY5QF425;
-				ENABLE_HARDENED_RUNTIME = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = AppKit/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_NSMainStoryboardFile = Main;
-				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
-				INFOPLIST_OUTPUT_FORMAT = XML;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.setapp.fmwk.macos.TestApp-setapp";
-				PRODUCT_NAME = "SampleApp-AppKit-Swift-Pods";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "match Development com.setapp.fmwk.macos.TestApp-setapp macos";
-				SDKROOT = macosx;
-				SUPPORTED_PLATFORMS = macosx;
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Debug;
-		};
-		5540A12A29806FEF00FBB865 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 08708E1348A2E6D15DF31BD8 /* Pods-AppKit Sample (Swift, Pods).release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CODE_SIGN_ENTITLEMENTS = Shared/SampleApp.entitlements;
-				CODE_SIGN_IDENTITY = "Developer ID Application";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
-				CODE_SIGN_STYLE = Manual;
-				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=macosx*]" = MEHY5QF425;
-				ENABLE_HARDENED_RUNTIME = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = AppKit/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_NSMainStoryboardFile = Main;
-				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
-				INFOPLIST_OUTPUT_FORMAT = XML;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.setapp.fmwk.macos.TestApp-setapp";
-				PRODUCT_NAME = "SampleApp-AppKit-Swift-Pods";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "match Direct com.setapp.fmwk.macos.TestApp-setapp macos";
-				SDKROOT = macosx;
-				SUPPORTED_PLATFORMS = macosx;
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
-		};
 		5540A187298070B100FBB865 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -2773,87 +2077,6 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.setapp.fmwk.ios.TestApp;
 				PRODUCT_NAME = "SampleApp-UIKit-Swift-Manual";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AppStore com.setapp.fmwk.ios.TestApp";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		5540A199298070BB00FBB865 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0756937D9592F4E4414C34F3 /* Pods-UIKit Sample (Swift, Pods).debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CODE_SIGN_STYLE = Manual;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MEHY5QF425;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = UIKit/Swift/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_PREPROCESS = NO;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETPLACES = com.macpaw.marketplace.ios.eu;
-				PRODUCT_BUNDLE_IDENTIFIER = com.setapp.fmwk.ios.TestApp;
-				PRODUCT_NAME = "SampleApp-UIKit-Swift-Pods";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.setapp.fmwk.ios.TestApp";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		5540A19A298070BB00FBB865 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 089EF6C54A1007FC37840632 /* Pods-UIKit Sample (Swift, Pods).release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CODE_SIGN_IDENTITY = "Apple Distribution";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
-				CODE_SIGN_STYLE = Manual;
-				DEVELOPMENT_TEAM = "";
-				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MEHY5QF425;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = UIKit/Swift/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Sample App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MacPaw Way Ltd. All rights reserved.";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_PREPROCESS = NO;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETPLACES = com.macpaw.marketplace.ios.eu;
-				PRODUCT_BUNDLE_IDENTIFIER = com.setapp.fmwk.ios.TestApp;
-				PRODUCT_NAME = "SampleApp-UIKit-Swift-Pods";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AppStore com.setapp.fmwk.ios.TestApp";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -2986,7 +2209,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 49;
+				CURRENT_PROJECT_VERSION = 50;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = MEHY5QF425;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -3008,7 +2231,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MACOSX_DEPLOYMENT_TARGET = 12.0;
-				MARKETING_VERSION = 5.5.6;
+				MARKETING_VERSION = 5.6.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -3059,7 +2282,7 @@
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application: Setapp Limited (MEHY5QF425)";
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 49;
+				CURRENT_PROJECT_VERSION = 50;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = MEHY5QF425;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -3075,7 +2298,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MACOSX_DEPLOYMENT_TARGET = 12.0;
-				MARKETING_VERSION = 5.5.6;
+				MARKETING_VERSION = 5.6.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -3581,24 +2804,6 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		550EB087290AC6D100FAD77D /* Build configuration list for PBXNativeTarget "AppKit Sample (Obj-C, Pods)" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				550EB088290AC6D100FAD77D /* Debug */,
-				550EB089290AC6D100FAD77D /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		550EB098290AC6E900FAD77D /* Build configuration list for PBXNativeTarget "UIKit Sample (Obj-C, Pods)" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				550EB099290AC6E900FAD77D /* Debug */,
-				550EB09A290AC6E900FAD77D /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		550EB0AA290AC76700FAD77D /* Build configuration list for PBXNativeTarget "AppKit Sample (Obj-C, Manual)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -3644,29 +2849,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5540A12829806FEF00FBB865 /* Build configuration list for PBXNativeTarget "AppKit Sample (Swift, Pods)" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				5540A12929806FEF00FBB865 /* Debug */,
-				5540A12A29806FEF00FBB865 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		5540A186298070B100FBB865 /* Build configuration list for PBXNativeTarget "UIKit Sample (Swift, Manual)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5540A187298070B100FBB865 /* Debug */,
 				5540A188298070B100FBB865 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		5540A198298070BB00FBB865 /* Build configuration list for PBXNativeTarget "UIKit Sample (Swift, Pods)" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				5540A199298070BB00FBB865 /* Debug */,
-				5540A19A298070BB00FBB865 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

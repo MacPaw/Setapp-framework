@@ -553,6 +553,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 @property (nonatomic) enum STPLogLevel logLevel SWIFT_UNAVAILABLE_MSG("Instance property is no longer available. Use the class property STPManager.logLevel instead.");
 - (void)setLogHandle:(void (^ _Nullable)(NSString * _Nonnull, enum STPLogLevel))logHandle SWIFT_UNAVAILABLE_MSG("Instance method is no longer available. Use the class method STPManager.setLogHandle: instead.");
 /// Resets the inner state and deauthenticates current user.
+/// On iOS, also deletes the keychain items the Setapp framework stores under its own service names:
+/// the Setapp session, license, cached subscription, device identifier, vendor token, and customer identity.
+/// Keychain items of the host app and of other libraries are not affected.
 - (void)reset;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");

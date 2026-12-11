@@ -222,6 +222,43 @@ public struct SetappPendingUpdate : Swift.Equatable, Swift.Sendable {
   public init(version: Swift.String, buildNumber: Swift.String? = .none, releaseNotes: Swift.String? = .none)
   public static func == (a: Setapp.SetappPendingUpdate, b: Setapp.SetappPendingUpdate) -> Swift.Bool
 }
+public struct SetappUpdateError : Swift.Error, Swift.Sendable {
+  public let code: Setapp.SetappUpdateError.Code
+}
+extension Setapp.SetappUpdateError {
+  public enum Code : Swift.Int, Swift.Equatable, Swift.Sendable {
+    case general
+    case insufficientPermissions
+    case appIsRunning
+    case upToDate
+    case setappUpdateRequired
+    public init?(rawValue: Swift.Int)
+    public typealias RawValue = Swift.Int
+    public var rawValue: Swift.Int {
+      get
+    }
+  }
+}
+extension Setapp.SetappUpdateError : Foundation.LocalizedError {
+  public var errorDescription: Swift.String? {
+    get
+  }
+  public var failureReason: Swift.String? {
+    get
+  }
+  public var recoverySuggestion: Swift.String? {
+    get
+  }
+}
+extension Setapp.SetappUpdateError : Foundation.CustomNSError {
+  public static let errorDomain: Swift.String
+  public var errorCode: Swift.Int {
+    get
+  }
+  public var errorUserInfo: [Swift.String : Any] {
+    get
+  }
+}
 extension Setapp.SetappAppPurchaseType : Swift.Equatable {}
 extension Setapp.SetappAppPurchaseType : Swift.Hashable {}
 extension Setapp.SetappAppPurchaseType : Swift.RawRepresentable {}
@@ -230,3 +267,5 @@ extension Setapp.SetappLogLevel : Swift.RawRepresentable {}
 extension Setapp.SetappUsageEvent : Swift.Equatable {}
 extension Setapp.SetappUsageEvent : Swift.Hashable {}
 extension Setapp.SetappUsageEvent : Swift.RawRepresentable {}
+extension Setapp.SetappUpdateError.Code : Swift.Hashable {}
+extension Setapp.SetappUpdateError.Code : Swift.RawRepresentable {}
