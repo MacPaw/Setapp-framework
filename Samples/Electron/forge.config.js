@@ -1,4 +1,17 @@
 const path = require('path');
+const { writeApiKeyFile } = require('./scripts/api-key');
+
+// notarytool needs a path to the .p8 key file; write it once and remove it when forge exits.
+let osxNotarize;
+if (process.env.NOTARIZE === 'true') {
+  const apiKey = writeApiKeyFile();
+  process.on('exit', apiKey.cleanup);
+  osxNotarize = {
+    appleApiKey: apiKey.keyPath,
+    appleApiKeyId: apiKey.keyId,
+    appleApiIssuer: apiKey.issuerId,
+  };
+}
 
 module.exports = {
   packagerConfig: {
@@ -13,12 +26,7 @@ module.exports = {
       entitlements: path.resolve(__dirname, 'scripts/entitlements.mac.plist'),
       'entitlements-inherit': path.resolve(__dirname, 'scripts/entitlements.mac.plist'),
     },
-    osxNotarize: process.env.NOTARIZE === 'true'
-      ? {
-          appleApiKey: process.env.APP_STORE_CONNECT_API_KEY_KEY_ID,
-          appleApiIssuer: process.env.APP_STORE_CONNECT_API_KEY_ISSUER_ID,
-        }
-      : undefined,
+    osxNotarize,
     extraResource: [
       path.resolve(__dirname, 'app/res/setappPublicKey.pem'),
     ],
@@ -47,13 +55,6 @@ module.exports = {
     {
       name: '@electron-forge/maker-zip',
       platforms: ['darwin'],
-    },
-    {
-      name: '@electron-forge/maker-dmg',
-      platforms: ['darwin'],
-      config: {
-        format: 'ULFO',
-      },
     },
   ],
   plugins: [

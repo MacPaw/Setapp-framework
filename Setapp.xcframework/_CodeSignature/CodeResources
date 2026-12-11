@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/Headers/Setapp-Swift.h</key>
 		<data>
-		ttFjr8g+gJ5x1w7fLjXzhaT08wc=
+		8ps+yvywiNpfcIWD/5RmZ/bXF2s=
 		</data>
 		<key>ios-arm64/Headers/Setapp.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/Headers/Setapp/Setapp-Swift.h</key>
 		<data>
-		ttFjr8g+gJ5x1w7fLjXzhaT08wc=
+		8ps+yvywiNpfcIWD/5RmZ/bXF2s=
 		</data>
 		<key>ios-arm64/Headers/Setapp/Setapp.h</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>ios-arm64/Setapp.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		3RHf+x/B741qSnecUpPw9VhqqKI=
+		VxPQgc8jRkbEHX8/mfWE0viH+Cg=
 		</data>
 		<key>ios-arm64/Setapp.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
@@ -34,15 +34,15 @@
 		</data>
 		<key>ios-arm64/SetappAI.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		JMF/L28PXKcKOp/z3UyfdNd42SM=
+		9NI+a0KtdZX8KQZmT07LQmUXRJ8=
 		</data>
 		<key>ios-arm64/SetappAI.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		vbOrcYP8vW+lXFAdGHAls6WoL9c=
+		plmg8mZLB08kSkNzGP81X7Jgbhg=
 		</data>
 		<key>ios-arm64/libSetapp.a</key>
 		<data>
-		EdRSBDW9tHFeJDuilzoBmNMopSk=
+		bpyhspLn6cQXkmWY3zjsfWyUTJs=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/Headers/Setapp-Swift.h</key>
 		<data>
@@ -66,43 +66,43 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/Setapp.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<data>
-		kxblCDiNDOLoU3C4LT5Sk/fb6ls=
+		ufsD8n4vIRdPAdOMVSAZC9saB9I=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/Setapp.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<data>
-		lldSMXHx8AWpJSR52ElAnWUqqWs=
+		r/j0L19F1/5JgKm6TDxaVHwVtD0=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/Setapp.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<data>
-		XFxXmnB9RgGkcsG0CPKSFWvkmUU=
+		m0V4xg1ai/yk1hrXyP0ZR111nzc=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/Setapp.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<data>
-		OuxcKkgI1K4yeAEikCgRWiXIQVY=
+		TUmWR2A0dpH8pmPGAFNsPmWhEI0=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<data>
-		U0gkCMZDrAdxwF3BSjXqxGtfrS4=
+		m+FIlAp7+zBWRvYT/F4ZwRwQXa8=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<data>
-		H67E6ShJUSoatmLwWLKcXt4VIPQ=
+		504uiv5q4Xks0aqCmyHgs1Wx8hk=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<data>
-		BLqdAclmy7J5+PrvMRbujAPh9QY=
+		SrEMd8RkLQQvmGCMUKdiieBtb9U=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<data>
-		QKXCVaYs8Csfin4PdDKLeLi4Mro=
+		7Vy9GEwE4y0vSRGcanl4wdh2AS4=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/libSetapp.a</key>
 		<data>
-		CA8gfsaSIkbjqjWgYnFyPz7eXGU=
+		NQhwDPVec4MnKJH5dsM24TlOiHM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Headers/Setapp-Swift.h</key>
 		<data>
-		6BIqtXkVsPdBEeytb1TH/tYfhz4=
+		626OY2Jx+5pxXUHO0tiM/RZYoQg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Headers/Setapp.h</key>
 		<data>
@@ -110,7 +110,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Headers/Setapp/Setapp-Swift.h</key>
 		<data>
-		6BIqtXkVsPdBEeytb1TH/tYfhz4=
+		626OY2Jx+5pxXUHO0tiM/RZYoQg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Headers/Setapp/Setapp.h</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Setapp.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Xw7qT9c3UMRFvaN5b2Zn/0/awQw=
+		y0IuUpFzJldNY16K75oaPynIGzw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Setapp.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Setapp.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0ODW3pOzbONxTma5nGxzmF9fKe4=
+		gT5Sji9I2/wuyvgyGzNxoZA6AHw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Setapp.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -138,23 +138,23 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SetappAI.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		2/g6gyLNxpB6m01f2u1ECqOwZSM=
+		EoSANRIAMUsjlP6zcOr2uJavmwg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SetappAI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		FnlT+7pkHUQdhcuiBPSUOIQNNqI=
+		E9sqByICWSJOUEomPqDsuLF8fbs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SetappAI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		jOHUt9gedau7IUDkeqdsb/sZ/kw=
+		sqDi5Zug9za954HkWjTw6DMgbmQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SetappAI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		llCEvh2nwZCtZW1pFWAO1rTKHlQ=
+		i7FL8853kREcgMNErD5N4uRyNo4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/libSetapp.a</key>
 		<data>
-		OBc0kogp3dBOn/eTrIVt3olV2cU=
+		Uf9SyZpdLztej/9jLMUjL8GynOc=
 		</data>
 		<key>macos-arm64_x86_64/Headers/Setapp-Swift.h</key>
 		<data>
@@ -178,39 +178,39 @@
 		</data>
 		<key>macos-arm64_x86_64/Setapp.swiftmodule/arm64-apple-macos.swiftdoc</key>
 		<data>
-		AhWh33sO4dS6ghlf2FjmHJfO1Yg=
+		o8e1m0ctAiDp+FW8tVU0ovzbJhs=
 		</data>
 		<key>macos-arm64_x86_64/Setapp.swiftmodule/arm64-apple-macos.swiftinterface</key>
 		<data>
-		er5KVs5AjbieQPnJtQmKjZ15w9A=
+		3UNf+s13vbnbU0+GB3Pn2BcJzyI=
 		</data>
 		<key>macos-arm64_x86_64/Setapp.swiftmodule/x86_64-apple-macos.swiftdoc</key>
 		<data>
-		hUIY2lMAIFHpZqR1wxOc9C7H3F8=
+		mc1w9dAqVJPtPF8bSLz57UdtMZc=
 		</data>
 		<key>macos-arm64_x86_64/Setapp.swiftmodule/x86_64-apple-macos.swiftinterface</key>
 		<data>
-		yxFIfaMuvEfUzbwP9KuF3SoXJXk=
+		vahUQ0kVJoJf9Jvx0RLBcmiKVkE=
 		</data>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/arm64-apple-macos.swiftdoc</key>
 		<data>
-		PEu6hqn9Ijm7ApjG9nBMvRRz2l8=
+		onsUs2bb305S6y+rZGUmMn4bywY=
 		</data>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/arm64-apple-macos.swiftinterface</key>
 		<data>
-		P77eapVD3VfnnSWA01kesWMFLCg=
+		ZKGOBGFJhoEPqZfxWUS+L60MIEg=
 		</data>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/x86_64-apple-macos.swiftdoc</key>
 		<data>
-		D4fIMmceeexqCplOjnNtCc1jl64=
+		sY0w8XfhBXTZG/qOjp//eugOMd4=
 		</data>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/x86_64-apple-macos.swiftinterface</key>
 		<data>
-		S+ye4zq16ev2GDbhmMaDzGteEmc=
+		huSHYsPqV83iBN4w7ZhPsVQYPtI=
 		</data>
 		<key>macos-arm64_x86_64/libSetapp.a</key>
 		<data>
-		8OL6py3rBu5bwrfbKHk9lKCJaEo=
+		McOH+5FAvF1lGgTY++t1qneTNVg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -219,7 +219,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3o18We4DHWGaZ7cWsYczY4Lrac+YGkaRwHLBhwF2dcQ=
+			0E5S3hZsssfGrVtEW9mrpLk2Yln49qo1ohMaXhe6xFo=
 			</data>
 		</dict>
 		<key>ios-arm64/Headers/Setapp.h</key>
@@ -233,7 +233,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3o18We4DHWGaZ7cWsYczY4Lrac+YGkaRwHLBhwF2dcQ=
+			0E5S3hZsssfGrVtEW9mrpLk2Yln49qo1ohMaXhe6xFo=
 			</data>
 		</dict>
 		<key>ios-arm64/Headers/Setapp/Setapp.h</key>
@@ -254,7 +254,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s5f/WXgTxstGCrplLozyKdJZNdMv485XENc7EnJgJWM=
+			2Fsu9oMB5mzjtu8k0XVEoiIPPfFYDZY01R0iEBcuAAY=
 			</data>
 		</dict>
 		<key>ios-arm64/Setapp.swiftmodule/arm64-apple-ios.swiftinterface</key>
@@ -268,21 +268,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fDc8+ymGnHLmzW9rClDzoqYESM+4PAnkrumjxUd2jO4=
+			t1K9Z/WQ2p857+GwovOMhUv9pCGS0uqWgk8pTKoQAms=
 			</data>
 		</dict>
 		<key>ios-arm64/SetappAI.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/uNVXwEc89PKsi7/EX4XD/W0TwmJclDfl1wCFAS5uBE=
+			YtrSZi83hXynCVxpcrw0a4SadJgQ6iFsXfbpPIeNs30=
 			</data>
 		</dict>
 		<key>ios-arm64/libSetapp.a</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IMzfHC7e1kFkuxzao7WJdClsJnQcEuOS3v/M9VJxz1c=
+			jvi2zFxSB3AK5mVbIdQHUZyF3F4Lw9YTbyZVtx/ovp0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/Headers/Setapp-Swift.h</key>
@@ -324,70 +324,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nxmEJqhc0HPQyVrxTnKopHcKiqCLFmro52eIsox3Glo=
+			MoR4Y1dTM8mcQZcJFvoZxdT9NnWexl5jDSCqduPnC58=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/Setapp.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K+Ga3yIryXK7eYyfsO2vh13dWde90SOYzXYmoYX/Kmc=
+			6riy0E8KGB8CYNrtsEAkg/RTI6IBfp6BcIMUmtB3HBI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/Setapp.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			i5QWk6Y8Z6ixSN7OfDGseUun6QXmv2dzdlWUFgl1oQg=
+			z4UF7SQScEAB+0rAKG6GAHnmtQ0DTVRgyRcE5OnlVpM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/Setapp.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZT7ejgTZt6C8zahUZJ7HwM3P90C6QMw60VARoke/i1Q=
+			HfYIrhSFYEzYCkuODq/Bb824N2YWGmXtJMFVyf8yMg4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			B+V/4w4duXNVyC3hV2qBPA1vINzuIb1fZYA1om5kCWg=
+			53kG6qaJ5+OUYMNzc+7XTpzOwIYh0rT8UphK7gfX3b4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x5B5Bu6l6glgO4C+qxviI0l0ShbQD5GBFnmn+YNir2k=
+			5sDACa63UfJ42BSXyOqp/Rple77OWeAbaxyGruSh5Mg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zn3nKsy5JtX7Dk9YFWYResck3CvuswLnwR/dQiR9X74=
+			pZddHWsw8GdwFOFDqCkm6jyZtao/Rk6NzG4NlDLkXuw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/SetappAI.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3k8DwMUvaahFH/GwkdEO63OJnK4CGbws06mFFmRJM30=
+			wPyLHGF8Xw7eaA5AsbSq6Gn4n2Iun+ncURH45wMD3dA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/libSetapp.a</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZvN/Qup1miRLZ08RuGSePQI++6Hn+Y1A4VIj+H1F4fI=
+			uH8/40xzYADOdDC+9yp2Mr7QSG6MC5eE7/+h0jNepog=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/Setapp-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CO4Ux122+Jq3fZ2uNiLF+Rsap5ZqEROd+4KB4O27L30=
+			kipgAkz5pWF1PPqfpc6LlnzmF4mrMBffqIcTK6sTV6s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/Setapp.h</key>
@@ -401,7 +401,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CO4Ux122+Jq3fZ2uNiLF+Rsap5ZqEROd+4KB4O27L30=
+			kipgAkz5pWF1PPqfpc6LlnzmF4mrMBffqIcTK6sTV6s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/Setapp/Setapp.h</key>
@@ -422,7 +422,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qtw1tXIVZZVnBfXuj7fbVlLdescJViliVXYBfGOV4TI=
+			pHl+2bEmfayrFIv8bFGNxoi7Irwqn7A3TNUjSiVLuKA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Setapp.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -436,7 +436,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/MEybZSJHFYZrmmGCGW8Z98Fht2jIEQz0ZYOWXHd0uM=
+			FgkWkhkkYFDGmVBTdq67V79gmvt0yWDGstF7AKk0fGw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Setapp.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -450,35 +450,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FFuytQdRVs1BN5AXUdWTdNGo70whEF7acQKQLg7186I=
+			qjw0cMj+b5AZUa1EeR/GzjieoccRf6HsLHICKKuqUGE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SetappAI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eb8HaxGxpve0dQLNyrGTG76eKo9+cFs6IUAcMb4MqBk=
+			SMdt2mXTExpkflgZ5NN0Ta9MhZbVJfvsy00xSAo+xjE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SetappAI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jUwp8y29P1UhEsxNj8Y+wEUp9x35K28aortAaywRG2Q=
+			rogE1mB617iJrR0LJ33VM/UsOqm0jq36KuNPtJXxqws=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SetappAI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eZsYwDgyxbE4N3EoH3PI4kYhwjGZT0yTvF2AEFz81Ls=
+			XV1qUueM32PIIc78/B0gYRgqN2WjC0ugHNXIsudq8Eo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/libSetapp.a</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6ZfJoPhWIplgMB/t5cpYuZwT2eK87BVjmZqSr8bP3GY=
+			Ja9NDLaJU8PdnjhkMJ25aINRmlRoxlOI1auzByMdb2E=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/Headers/Setapp-Swift.h</key>
@@ -520,63 +520,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			k6TQFDCHLt2pQOkipsZifhBkzQhxDRFHCKb/LDpljkk=
+			QOqSko7Au6oKfQv0+Q2+/h/OvJ1DyATC1X9TVYAlFi4=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/Setapp.swiftmodule/arm64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			60Z6Hm0+Ep8eZDwsUQ3eUoU6eJorRGGmUBdvp8//MTE=
+			uzp8FnGj1lQb9Dkc/IqtmsU3HO2uH4J4D9Hb6JhVu+o=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/Setapp.swiftmodule/x86_64-apple-macos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8hjfHzBR3njTEXJqjo5vMggz/oogcIGh95wtSQ6B0WU=
+			7JkcwY/LiOmE/4X7jQ6RdUc+a7Dn4P0oaD9RJ7O/HEg=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/Setapp.swiftmodule/x86_64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VRqI2YWQ2q6ICqN4+MtAdi0P2mHPgwwDO+le4NAGqSk=
+			N5WvOQNgxXdW5d215HWdTWhnSRPXxN/fBdVOgbN1oO0=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/arm64-apple-macos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NY3jcykSBYOy7gm5IU9Lm/rKrZwjZLZQb1UaR4PE23w=
+			Z862qBcIyrlHRzqYb4VlXTeGDugi+EbArtCPuqUUIWU=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/arm64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/GrTa4CTenVEX1jTSvgG2xl/bqu3MqGGEGOkW3P0GRw=
+			m7CpCj5Y2dwKMHQZbeiBQRl9DpaMMxoDPRH/u/36j9w=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/x86_64-apple-macos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8cdz2UXyNnXo8fCt/8BjUBsjv8+WLDGDKrquzaBlURo=
+			nV+hrhgvACcJzYa2PYVxt7IAh+aHKnpjKczoSYBuBFo=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/SetappAI.swiftmodule/x86_64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9ssCQiZqowHwCvGyn5TMN1ItNzayOVU9BMUpH7/y5D8=
+			NVb1o3VTzRyjjx9nd7wB9DDV1Pg+spUSy+uFllbGQDA=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/libSetapp.a</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7IRaGCSEjYEAmpv7Uomezz//FmgDsvP1b1Yi8OJpVyI=
+			FxVgmUbX2R+cvxVZ4txXaEvkVGL5azD+D34ytFnwFU0=
 			</data>
 		</dict>
 	</dict>

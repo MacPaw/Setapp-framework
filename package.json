@@ -1,6 +1,6 @@
 {
   "name": "@setapp/framework-wrapper",
-  "version": "5.5.6",
+  "version": "5.6.0",
   "description": "Setapp Framework Node.js wrapper",
   "main": "./nodejs/dist/lib/setapp.js",
   "scripts": {
@@ -10,12 +10,13 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "node-addon-api": "^7.0.0",
-    "rimraf": "^5.0.5"
+    "node-addon-api": "^7.0.0"
   },
   "devDependencies": {
     "@types/node": "^20.4.5",
-    "electron": ">= 13",
+    "electron": "45.5.0",
+    "node-gyp": "13.1.0",
+    "rimraf": "^6.1.4",
     "typescript": "^5.1.6"
   },
   "engines": {
